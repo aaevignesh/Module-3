@@ -12,10 +12,10 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 ## 🧾 Program
       x = ('n', 'e', 'x', 't', 6, 7, 8)
       print("'n' in tuple:", 'n' in x)
-      print("'8' in tuple:", 8 in x)
+      print("8 in tuple:", 8 in x)
 
 ## Output
       'n' in tuple: True
-      '8' in tuple: True
+       8 in tuple: True
 ## Result
 Thus the Python program that checks if the element `'n'` and the element `8` exist within a given tuple has been done and the output is verified.
