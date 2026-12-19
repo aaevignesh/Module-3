@@ -16,12 +16,12 @@ To write a Python program that filters out and returns all elements from a list 
 ## 🧾 Program
          import re
          
-         a= []
+         l1= []
          items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
          for i in items:
              if not re.search(r"e", i):
-                 a.append(i)
-         print("Words without 'e':", a)
+                 l1.append(i)
+         print("Words without 'e':", l1)
 ## Output
          Words without 'e': ['goal', 'sit']
 ## Result
